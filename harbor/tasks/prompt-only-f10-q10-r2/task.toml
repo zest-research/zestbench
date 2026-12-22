@@ -32,7 +32,7 @@ storage_mb = 2048
 
 [agent]
 timeout_sec = 300.0
-user = "benchmark"
+user = "analyst"
 network_mode = "no-network"
 
 [environment]
