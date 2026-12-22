@@ -61,6 +61,8 @@ REQUIRED_DOCS = [
 
 # Retired non-CC-BY-4.0 identifiers that must never appear in benchmark/, harbor/, or traces/
 FORBIDDEN_RETIRED_SOURCES = (
+    "PMC13803052",
+    "10.3390/jof12110849",
     "PMC12350710",
     "PMC11889959",
     "10.1038/s41538-025-00451-6",
