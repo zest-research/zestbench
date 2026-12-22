@@ -33,7 +33,7 @@
     },
     {
       "cal_id": "F2_CAL_06",
-      "smiles": "C=CC(CCCC)=O",
+      "smiles": "C(CCC)CC(=O)C=C",
       "untreated_P1_FD": 32.0,
       "treated_FD": 64.0
     },
