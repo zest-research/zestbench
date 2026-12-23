@@ -253,7 +253,7 @@ digest = "sha256:1a54826fd3c254a131ff968561e0b73cfc40cc4bbba4101e6f7712051bd839a
 
 [[files]]
 path = "metric.py"
-digest = "sha256:355e4a3d4eba4f626bf3454fe0f552e1f79202ede097d01ba30cc9ad2f8d4f16"
+digest = "sha256:c11d57675ac96262257e0a008b5ce0b44f911d29fdf6c15e0893bddbdd7e1004"
 
 
 [metadata]
